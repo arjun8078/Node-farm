@@ -1,0 +1,20 @@
+{
+  "name": "node-farm",
+  "version": "1.0.0",
+  "description": "Learning nodejs",
+  "homepage": "https://github.com/arjun8078/Node-farm#readme",
+  "bugs": {
+    "url": "https://github.com/arjun8078/Node-farm/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arjun8078/Node-farm.git"
+  },
+  "license": "ISC",
+  "author": "Arjun",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
